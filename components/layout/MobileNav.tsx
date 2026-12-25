@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Image from "next/image";
 import { Link, usePathname } from "@/i18n/routing";
 import { useTranslations } from "next-intl";
 import { ThemeToggle } from "./ThemeToggle";
@@ -28,9 +29,16 @@ export function MobileHeader() {
       <Link 
         href="/" 
         onClick={handleLogoClick}
-        className="font-bold text-lg text-foreground"
+        className="flex items-center gap-2 font-bold text-lg text-foreground"
       >
-        Dimas Rofi&apos;
+        <Image
+          src="/dimas_profile.png"
+          alt="Dimas Rofi' Logo"
+          width={28}
+          height={28}
+          className="w-7 h-7 rounded-full object-cover object-top border border-border"
+        />
+        <span>Dimas Rofi&apos;</span>
       </Link>
       <div className="flex items-center gap-3">
         <LanguageSwitcher />

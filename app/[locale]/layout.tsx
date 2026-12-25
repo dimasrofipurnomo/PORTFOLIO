@@ -32,7 +32,12 @@ export async function generateMetadata({
   return {
     title: t("title"),
     description: t("description"),
-    metadataBase: new URL("https://dimasrofi-portfolio.vercel.app"),
+    icons: {
+      icon: "/dimas_profile.png",
+      shortcut: "/dimas_profile.png",
+      apple: "/dimas_profile.png",
+    },
+    metadataBase: new URL("https://www.dimasrofi.my.id"),
     alternates: {
       canonical: `/${locale}`,
       languages: {
@@ -43,7 +48,7 @@ export async function generateMetadata({
     openGraph: {
       title: t("title"),
       description: t("description"),
-      url: `https://dimasrofi-portfolio.vercel.app/${locale}`,
+      url: `https://www.dimasrofi.my.id/${locale}`,
       siteName: "Dimas Rofi' Purnomo",
       images: [
         {

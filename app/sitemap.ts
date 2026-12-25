@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 import { projects } from "@/data/projects";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://dimasrofi-portfolio.vercel.app";
+  const baseUrl = "https://www.dimasrofi.my.id";
   const locales = ["en", "id"];
   const staticRoutes = ["", "/about", "/projects", "/organization"];
   

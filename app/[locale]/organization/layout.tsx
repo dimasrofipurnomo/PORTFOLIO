@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: LayoutProps) {
     openGraph: {
       title: t("title"),
       description: t("description"),
-      url: `https://dimasrofi-portfolio.vercel.app/${locale}/organization`,
+      url: `https://www.dimasrofi.my.id/${locale}/organization`,
       type: "website",
     },
   };

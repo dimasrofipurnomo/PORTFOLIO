@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Image from "next/image";
 import { Link, usePathname } from "@/i18n/routing";
 import { useTranslations } from "next-intl";
 import { ThemeToggle } from "./ThemeToggle";
@@ -78,9 +79,16 @@ export function Navbar() {
         <Link 
           href="/" 
           onClick={handleLogoClick}
-          className="font-bold text-xl tracking-tight text-foreground transition-colors hover:text-primary"
+          className="flex items-center gap-2.5 font-bold text-xl tracking-tight text-foreground transition-colors hover:text-primary"
         >
-          Dimas Rofi&apos;
+          <Image
+            src="/dimas_profile.png"
+            alt="Dimas Rofi' Logo"
+            width={32}
+            height={32}
+            className="w-8 h-8 rounded-full object-cover object-top border border-border"
+          />
+          <span>Dimas Rofi&apos;</span>
         </Link>
 
         {/* Desktop Links & Actions */}
